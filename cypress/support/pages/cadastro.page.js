@@ -1,0 +1,26 @@
+export const cadastroPage = {
+    entrarPageCadastro: () => cy.get('strong'),
+    nome: () => cy.get('[name="name"]'),
+    cpf: () => cy.get('[name="cpf"]'),
+    email: () => cy.get('[name="email"]'),
+    whatsapp: () => cy.get('[name="whatsapp"]'),
+    cep: () => cy.get('[name="postalcode"]'),
+    clicarBuscarCep: () => cy.get('input[value="Buscar CEP"]'),
+    rua: () => cy.get('[name="address"]'),
+    numeroEndereco: () => cy.get('[name="address-number"]'),
+    complemento: () => cy.get('[name="address-details"]'),
+    bairro: () => cy.get('[name="district"]'),
+    cidadeUf: () => cy.get('[name="city-uf"]'),
+    metodoEntrega: () => cy.contains('form fieldset', 'Método de entrega'),
+    anexarCnh: () => cy.get('input[type="file"]'),
+    clicarCadastro: () => cy.get('.button-success'),
+    msgCadastroSucesso: () => cy.get('.swal2-popup'),
+    msgErroNome: () => cy.get(':nth-child(2) > :nth-child(2) > :nth-child(1) > .alert-error'),
+    MsgErroCpf: () => cy.get(':nth-child(2) > :nth-child(2) > .alert-error'),
+    MsgErroEmail: () => cy.get(':nth-child(3) > :nth-child(1) > .alert-error'),
+    MsgErroCep: () => cy.get(':nth-child(3) > :nth-child(2) > :nth-child(1) > .alert-error'),
+    MsgErroNumeroEndereco: () => cy.get(':nth-child(4) > :nth-child(1) > .alert-error'),
+    msgErroMetodoEntrega: () => cy.get(':nth-child(4) > .alert-error'),
+    msgErroCnh: () => cy.get('form > :nth-child(6)')
+}
+
